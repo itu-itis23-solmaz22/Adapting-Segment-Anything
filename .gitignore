@@ -1,0 +1,28 @@
+# --- Data Sets ---
+data/
+*.nii.gz
+*.png
+*.npy
+
+# --- Checkpoints ---
+checkpoints/
+*.pth
+*.weights
+*.h5
+
+# --- Python & Env ---
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# --- IDE & OS ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Outputs & Temporary Files ---
+outputs/
+logs/

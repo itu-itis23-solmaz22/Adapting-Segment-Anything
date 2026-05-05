@@ -1,0 +1,21 @@
+# Core
+torch>=2.0.0
+torchvision
+numpy
+tqdm
+
+# Medical Imaging & CV
+nibabel
+opencv-python
+scikit-image
+matplotlib
+
+# Models & Fine-tuning
+segment-anything
+transformers
+accelerate
+ftfy
+regex
+
+# Evaluation
+scikit-learn
