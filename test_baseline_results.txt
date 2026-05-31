@@ -1,0 +1,12 @@
+Slice 0 - Organ ID: 5 - Dice: 0.9260
+Slice 1 - Organ ID: 5 - Dice: 0.9472
+Slice 2 - Organ ID: 6 - Dice: 0.9658
+Slice 3 - Organ ID: 6 - Dice: 0.9654
+Slice 4 - Organ ID: 6 - Dice: 0.9700
+Slice 5 - Organ ID: 13 - Dice: 0.6441
+Slice 6 - Organ ID: 13 - Dice: 0.9585
+Slice 7 - Organ ID: 5 - Dice: 0.9044
+Slice 8 - Organ ID: 5 - Dice: 0.9288
+Slice 9 - Organ ID: 2 - Dice: 0.9758
+
+Average Zero-shot Dice Score: 0.9186
