@@ -20,11 +20,11 @@ DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 MODEL_TYPE = "vit_b"
 
 # --- Dosya Yolları ---
-CHECKPOINT_PATH = "/content/drive/MyDrive/madsem_project/checkpoints/sam_vit_b_01ec64.pth" 
+CHECKPOINT_PATH = "/content/drive/MyDrive/medsam_project/checkpoints/sam_vit_b_01ec64.pth" 
 DATA_DIR = "/content/FLARE22_Preprocessed"             
-SPLIT_JSON = "/content/drive/MyDrive/madsem_project/split_metadata.json"                   
-SAVE_PATH = "/content/drive/MyDrive/madsem_project/checkpoints/best_medsam_decoder.pth"
-RESUME_PATH = "/content/drive/MyDrive/madsem_project/checkpoints/last_sam_checkpoint.pth"
+SPLIT_JSON = "/content/drive/MyDrive/medsam_project/split_metadata.json"                   
+SAVE_PATH = "/content/drive/MyDrive/medsam_project/checkpoints/best_medsam_decoder.pth"
+RESUME_PATH = "/content/drive/MyDrive/medsam_project/checkpoints/last_sam_checkpoint.pth"
 
 BATCH_SIZE = 2  
 EPOCHS = 10
